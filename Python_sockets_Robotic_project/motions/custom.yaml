@@ -1,4 +1,5 @@
 sequence_name: custom
+
 steps:
   - name: init
     motion: moveJ
@@ -19,7 +20,7 @@ steps:
 
   - name: give5
     motion: moveL
-    target_xyz_mm: [-300, -300, 300]
+    target_xyz_mm: [-400, -300, 500]
     target_rpy_deg: [0, 0, 90]
     acceleration: 1.2
     velocity: 0.10
